@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaxRD AI - Asistente Fiscal Inteligente</title>
+  <meta name="description" content="Solución de inteligencia artificial para asesoría fiscal en República Dominicana">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="icon" href="/assets/images/favicon.ico">
+</head>
+<body class="min-h-screen flex flex-col">
+  <!-- Header -->
+  <header class="header-gradient text-white shadow-lg">
+    <div class="container mx-auto px-4 py-6">
+      <div class="flex justify-between items-center">
+        <div class="flex items-center space-x-2">
+          <img src="/assets/images/logo.png" alt="TaxRD AI Logo" class="h-10">
+          <h1 class="text-2xl font-bold">TaxRD <span class="text-blue-200">AI</span></h1>
+        </div>
+        <nav class="hidden md:flex space-x-6">
+          <a href="#features" class="hover:text-blue-200 transition">Funcionalidades</a>
+          <a href="#about" class="hover:text-blue-200 transition">Nosotros</a>
+          <a href="#contact" class="hover:text-blue-200 transition">Contacto</a>
+        </nav>
+        <div class="flex items-center space-x-4">
+          <a href="/auth/login" class="btn-primary">Iniciar Sesión</a>
+          <button class="md:hidden" id="menu-toggle">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-r from-blue-50 to-indigo-50 py-20">
+    <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+      <div class="md:w-1/2 mb-10 md:mb-0">
+        <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6">Asistencia Fiscal con <span class="text-blue-600">Inteligencia Artificial</span></h2>
+        <p class="text-lg text-gray-600 mb-8">La solución más avanzada para el cumplimiento tributario en República Dominicana. Consultas en tiempo real, análisis predictivo y asesoría personalizada.</p>
+        <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+          <a href="/demo" class="btn-primary px-6 py-3 text-center">Ver Demo</a>
+          <a href="#features" class="bg-white text-blue-600 font-medium py-3 px-6 rounded-lg border border-blue-200 hover:bg-blue-50 transition text-center">Más Información</a>
+        </div>
+      </div>
+      <div class="md:w-1/2">
+        <img src="/assets/images/hero-ai.png" alt="TaxRD AI Interface" class="rounded-lg shadow-xl w-full max-w-md mx-auto">
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="py-20 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-4">Potentes Funcionalidades</h2>
+      <p class="text-gray-600 text-center max-w-2xl mx-auto mb-12">Descubre cómo TaxRD AI puede transformar tu gestión fiscal</p>
+      
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Feature 1 -->
+        <div class="card p-6">
+          <div class="bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold mb-2">Consulta Regulatoria</h3>
+          <p class="text-gray-600">Acceso instantáneo a las últimas normativas de la DGII con explicaciones claras y ejemplos prácticos.</p>
+        </div>
+        
+        <!-- Feature 2 -->
+        <div class="card p-6">
+          <div class="bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold mb-2">Análisis Predictivo</h3>
+          <p class="text-gray-600">Identifica patrones y recibe alertas proactivas sobre cambios fiscales que puedan afectar tu negocio.</p>
+        </div>
+        
+        <!-- Feature 3 -->
+        <div class="card p-6">
+          <div class="bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold mb-2">Optimización Fiscal</h3>
+          <p class="text-gray-600">Recomendaciones personalizadas para minimizar tu carga tributaria dentro del marco legal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI Chat Interface -->
+  <section class="py-20 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-lg overflow-hidden">
+        <div class="bg-blue-600 text-white p-4">
+          <h3 class="text-xl font-semibold">Asistente Fiscal TaxRD AI</h3>
+        </div>
+        <div class="p-4 h-96 overflow-y-auto" id="chat-container">
+          <!-- Mensajes del chat aparecerán aquí -->
+          <div class="flex mb-4">
+            <div class="bg-blue-100 rounded-lg p-3 max-w-xs">
+              <p class="text-gray-800">¡Hola! Soy tu asistente fiscal inteligente. ¿En qué puedo ayudarte hoy?</p>
+            </div>
+          </div>
+        </div>
+        <div class="p-4 border-t border-gray-200">
+          <form id="chat-form" class="flex">
+            <input type="text" id="user-input" placeholder="Escribe tu consulta fiscal..." class="flex-1 border border-gray-300 rounded-l-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <button type="submit" class="bg-blue-600 text-white px-4 py-2 rounded-r-lg hover:bg-blue-700 transition">Enviar</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-12">
+    <div class="container mx-auto px-4">
+      <div class="grid md:grid-cols-4 gap-8">
+        <div>
+          <h4 class="text-lg font-semibold mb-4">TaxRD AI</h4>
+          <p class="text-gray-400">La solución de inteligencia artificial líder para asesoría fiscal en República Dominicana.</p>
+        </div>
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Enlaces Rápidos</h4>
+          <ul class="space-y-2">
+            <li><a href="#" class="text-gray-400 hover:text-white transition">Inicio</a></li>
+            <li><a href="#features" class="text-gray-400 hover:text-white transition">Funcionalidades</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition">Precios</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition">Blog</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Legal</h4>
+          <ul class="space-y-2">
+            <li><a href="#" class="text-gray-400 hover:text-white transition">Términos de Servicio</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition">Política de Privacidad</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition">Aviso Legal</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Contacto</h4>
+          <p class="text-gray-400 mb-2">Santo Domingo, RD</p>
+          <p class="text-gray-400 mb-2">mendezhectorn@gmail.com</p>
+          <p class="text-gray-400">+1 849-220-4283</p>
+        </div>
+      </div>
+      <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+        <p>© 2023 TaxRD AI. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>
